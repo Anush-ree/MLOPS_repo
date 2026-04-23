@@ -1,6 +1,6 @@
 site_name: my_project
 site_description: "A short description of the project."
-site_author: "Amushree"
+site_author: "Anushree"
 
 theme:
   name: material
